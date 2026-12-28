@@ -1,7 +1,8 @@
 const openBtn = document.getElementById("openBtn");
 const closeBtn = document.getElementById("closeBtn");
 const chatOverlay = document.getElementById("chatOverlay");
-const base_link='https://lipahub.com/register.php?ref=Lanno'
+const base_link='https://www.maligain.com/register?ref=Yourcoach'
+const base_link1='https://starnova.co.ke/auth/register?ref=DDF753D5'
 
 openBtn.addEventListener("click", function () {
 
