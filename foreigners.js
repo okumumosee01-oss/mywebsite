@@ -135,7 +135,7 @@ function renderUsers(){
                     </button>
 
                     <button class="chat-btn">
-                        <a href="${base_link}"><img src="images/chaticon1.png"></a>
+                        <a href="${base_link1}"><img src="images/chaticon1.png"></a>
                     </button>
 
                 </div>
