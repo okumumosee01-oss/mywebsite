@@ -273,14 +273,14 @@ main { padding: 50px clamp(12px, 3vw, 35px); padding-top: 90px; }
 @media (max-width: 760px) { .footer-main { grid-template-columns: 1fr; gap: 23px; } .footer-bottom { flex-direction: column; } main { padding-left: 10px; padding-right: 10px; } }
 /* Smaller devices */
 @media (max-width: 768px) {
-    #hero {min-height: 75vh;padding: 30px 18px;}
-    #hero h1 {font-size: 30px;}
+    #hero {min-height: 45vh;padding: 30px 18px;}
+    #hero h1 {font-size: 27px;}
     #hero p { font-size: 16px;}
 }
 
 /* Very small devices */
 @media (max-width: 480px) {
-    #hero {min-height: 85vh; padding: 20px 15px;}
+    #hero {min-height: 38vh; padding: 20px 15px;}
     #hero h1 { font-size: 26px;}
     #hero p { font-size: 15px;}
 }
