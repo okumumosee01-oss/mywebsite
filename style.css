@@ -92,7 +92,60 @@ a{
     from{transform:translateX(0)}
     to{transform:translateX(-50%)}
 }
+#hero {
+    width: 100%;
+    margin: 0;
+    min-height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background-image: linear-gradient(to left,rgb(250, 233, 233), rgb(223, 253, 253));
+}
 
+#hero h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+#gradientT{
+    background: linear-gradient(135deg, #F5823D, #153F35);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#hero p {
+    font-size: clamp(15px, 2vw, 19px);
+    font-size: 14px;
+    font-family: sans-serif;
+    max-width: 650px;
+    line-height: 1.6;
+    margin: 0 auto;
+    color: rgb(0, 0, 0,.6);
+}
+#startChat{
+    padding: 15px 20px;
+    margin-top: 15px; margin-bottom: 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 250px;
+    color: white;
+    background-color:rgb(240, 100, 6) ;
+}
+
+#joinUsers{
+    color: #db6428;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 4px;
+    border: solid,rgb(205, 197, 197),1px;
+}
 main {
     padding: 50px;
 }
