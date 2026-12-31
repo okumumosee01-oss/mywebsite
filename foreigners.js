@@ -1,4 +1,8 @@
 const users = [
+     {
+        name:"Nifer M.", age:20, code:"DE", country:"Germany",
+        image:"images/nifer.jpeg", typing:true
+    },
     {
         name:"Mincy W.", age:38, code:"US", country:"USA",
         image:"images/margaret.jpg", typing:true
