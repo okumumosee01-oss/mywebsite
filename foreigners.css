@@ -127,6 +127,12 @@ body{
     font-weight:900;
     cursor:pointer;
     text-decoration: none;
+    color:white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
     
 }
 
@@ -137,6 +143,11 @@ body{
     border-radius:15px;
     background:#ead4b4;
     cursor:pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 @media(max-width:900px){
