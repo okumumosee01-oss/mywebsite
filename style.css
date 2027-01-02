@@ -139,12 +139,21 @@ a{
     background-color:rgb(240, 100, 6) ;
 }
 
+
+#join{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 #joinUsers{
     color: #db6428;
     font-weight: bold;
-    padding: 5px;
-    border-radius: 4px;
-    border: solid,rgb(205, 197, 197),1px;
+    padding: 10px 25px;
+    border-radius: 18px;
+    border: none;    
+    cursor: pointer;
+    background-color: rgba(46, 172, 151,.3);
 }
 main {
     padding: 50px;
