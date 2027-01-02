@@ -1,4 +1,8 @@
 const users = [
+       {
+        name:"Risper E.", age:48, code:"SE", country:"SWEDEN",
+        image:"images/lars.jpg", typing:true
+    },
      {
         name:"Nifer M.", age:20, code:"DE", country:"Germany",
         image:"images/nifer.jpeg", typing:true
@@ -19,10 +23,7 @@ const users = [
         name:"Karen P.", age:41, code:"AU", country:"AUSTRALIA",
         image:"images/karen.jpg", typing:true
     },
-    {
-        name:"Risper E.", age:48, code:"SE", country:"SWEDEN",
-        image:"images/lars.jpg", typing:true
-    },
+  
     {
         name:"James O.", age:51, code:"NY", country:"NEW YORK",
         image:"images/ingrid.jpg", typing:false
@@ -133,14 +134,9 @@ function renderUsers(){
                 </div>
 
                 <div class="buttons">
-
                      
-                    <button class="teach-btn"> <a href="${base_link}"> CHAT</a>
-                    </button>
-
-                    <button class="chat-btn">
-                        <a href="${base_link1}"><img src="images/chaticon1.png"></a>
-                    </button>
+                    <a class="teach-btn" href="${base_link}">CHAT</a>
+                    <a class="chat-btn" href="${base_link}"><img src="images/chaticon1.png"></a>
 
                 </div>
 
